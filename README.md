@@ -8,7 +8,7 @@ Programador Delphi apaixonado por criar soluções inovadoras e eficientes. Com 
 </div>
 <br/>
 
-![ThiagoMuzetti's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThiagoMuzetti&show_icons=true&theme=dark)
+![ThiagoMuzetti's GitHub stats](https://github-readme-stats.vercel.app/api?username=thiago-muzetti&show_icons=true&theme=dark)
 
 ## 🌐 Social
 
