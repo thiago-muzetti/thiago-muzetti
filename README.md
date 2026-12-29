@@ -1,97 +1,34 @@
-# 👋 Olá, eu sou Thiago
+# Hi, I'm Thiago Muzetti
 
-💻 Desenvolvedor de software focado em criar sistemas robustos, escaláveis e eficientes.
+Full-stack software engineer in Barretos, Brazil. I build enterprise systems that run close to the factory floor: production, commercial, procurement, billing and tax modules, plus direct integrations with production lines over Modbus TCP.
 
-Minha jornada começou no desenvolvimento **Delphi**, trabalhando com sistemas corporativos, integrações e soluções de negócio. Ao longo dos anos fui expandindo minha atuação para o desenvolvimento moderno, buscando dominar não apenas o código, mas todo o ciclo de vida de uma aplicação.
+I started on the service desk, moved into development in 2021, and am now a Senior Software Engineer at Minerva Foods. My core is Delphi and SQL Server. These days I also build web applications with React and Node.js, and integrate LLMs into internal processes.
 
-Atualmente estudo e desenvolvo soluções utilizando **frontend moderno, APIs, bancos de dados e infraestrutura**, sempre buscando entender como todas as peças se conectam.
+## Highlights
 
----
+- **International rollouts:** worked on-site in Australia on four system deployments, and supported on-site implementations at two units in Brazil and one in Chile.
+- **Industrial integration:** connected enterprise software directly to factory production lines using Modbus TCP.
+- **Support to senior engineer:** worked through service desk levels L1 to L3 before writing the software, so I care about what happens after the deploy.
 
-## 🚀 Stack & Conhecimentos
+## Tech
 
-### 💻 Desenvolvimento
+| Area | Tools |
+|---|---|
+| Core | Delphi, SQL Server, T-SQL |
+| Web | React, Node.js, JavaScript, TypeScript, REST APIs |
+| Also | Python, LLM integration |
+| Industrial | Modbus TCP, systems integration |
 
-<div>
+## Experience
 
-<img src="https://img.shields.io/badge/Delphi-E62431?style=for-the-badge&logo=delphi&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+| Role | Company | Period |
+|---|---|---|
+| Senior Software Engineer | Minerva Foods | Sep 2025 – present |
+| Mid-Level Software Engineer | Minerva Foods | Jan 2023 – Sep 2025 |
+| Junior Software Engineer | Minerva Foods | Jul 2021 – Dec 2022 |
+| IT Service Desk Analyst (L3) | Minerva Foods, via NetSolutions | Mar 2021 – Jul 2021 |
+| IT Service Desk Analyst (L1/L2) | Minerva Foods, via NetSolutions | Nov 2019 – Mar 2021 |
 
-</div>
+## Contact
 
-Experiência e estudos em:
-
-- 🖥️ Aplicações desktop corporativas com Delphi
-- 🌐 Aplicações web utilizando React + TypeScript
-- ⚙️ APIs REST e serviços backend
-- 🔐 Autenticação, integrações e comunicação entre sistemas
-- 🏗️ Arquitetura de aplicações
-
----
-
-### 🗄️ Banco de Dados
-
-<div>
-
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-
-</div>
-
-Experiência com:
-
-- Modelagem de bancos relacionais
-- Procedures e otimização de consultas
-- Integrações utilizando JSON
-- Automações e rotinas de processamento
-- Sistemas orientados a regras de negócio
-
----
-
-### ⚙️ Infraestrutura & DevOps
-
-<div>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
-
-</div>
-
-Interesse e experiência prática em:
-
-- 🐳 Docker e Docker Compose
-- 🌎 Reverse Proxy e publicação de aplicações
-- 🔄 CI/CD com GitHub Actions
-- 🐧 Administração Linux
-- 🔒 Redes, VPNs e segurança
-- 🖥️ Virtualização e servidores
-- ☁️ Arquitetura de ambientes
-
----
-
-## 🧠 Atualmente aprendendo
-
-```text
-Frontend
- └── React + TypeScript
-     └── Componentização, arquitetura e UX
-
-Backend
- ├── Node.js
- └── C#
-
-Infraestrutura
- ├── Docker
- ├── Nginx
- ├── Linux
- └── CI/CD
-
-Arquitetura
- ├── APIs REST
- ├── Microsserviços
- └── Boas práticas de desenvolvimento
+[LinkedIn](https://www.linkedin.com/in/thiago-muzetti/)
